@@ -1,5 +1,3 @@
-# Frequently Asked Questions (FAQ)
-
 Hi fellow distance transform fans. I figure I'll just jot some FAQ notes here until I can more formally integrate them into the repo somehow.
 
 ### Signed Distance Transform
